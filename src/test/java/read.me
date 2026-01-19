@@ -1,1 +1,14 @@
+пришлось использовать несколько зависимостей jUnit, так как была ошибка
 
+Internal Error occurred.
+org.junit.platform.commons.JUnitException: The wrapped NoSuchMethodError is likely caused by the versions of JUnit jars on the classpath/module path not being properly aligned.
+Please ensure consistent versions are used (see https://docs.junit.org/5.13.4/user-guide/#dependency-metadata).
+The following conflicting versions were detected:
+- org.junit.jupiter.api: 5.13.4
+- org.junit.jupiter.engine: 5.14.2
+- org.junit.platform.commons: 1.13.4
+- org.junit.platform.engine: 1.13.4
+- org.junit.platform.launcher: 1.13.4
+
+при двух зависимостях junit-jupiter-engine 5.14.2
+                      junit-jupiter-params 5.14.2
